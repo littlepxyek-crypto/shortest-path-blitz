@@ -15,7 +15,7 @@ from heapq import heappop, heappush
 def main():
     in_dir = "/input"
     name = None
-    for entry in os.listdir(in_dir):
+    for entry in sorted(os.listdir(in_dir)):
         if entry.endswith(".in"):
             name = entry
             break
